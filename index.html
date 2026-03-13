@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpsAI — AI Operations for Shopify Stores</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #1a1a1a; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        header { background: #0a0a0a; color: white; padding: 80px 0; text-align: center; }
+        h1 { font-size: 3.5rem; margin-bottom: 20px; }
+        .tagline { font-size: 1.5rem; color: #888; margin-bottom: 40px; }
+        .cta-button { display: inline-block; background: #0066ff; color: white; padding: 16px 40px; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 1.1rem; }
+        .cta-button:hover { background: #0052cc; }
+        section { padding: 80px 0; }
+        .problems { background: #f5f5f5; }
+        .problems h2 { text-align: center; margin-bottom: 60px; font-size: 2.5rem; }
+        .problem-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+        .problem-card { background: white; padding: 40px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .problem-card h3 { font-size: 1.3rem; margin-bottom: 15px; color: #0066ff; }
+        .services h2 { text-align: center; margin-bottom: 60px; font-size: 2.5rem; }
+        .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+        .pricing-card { border: 2px solid #e0e0e0; border-radius: 12px; padding: 40px; text-align: center; }
+        .pricing-card.featured { border-color: #0066ff; background: #f8fbff; }
+        .pricing-card h3 { font-size: 1.5rem; margin-bottom: 10px; }
+        .price { font-size: 3rem; font-weight: 700; margin: 20px 0; }
+        .price span { font-size: 1rem; color: #666; }
+        .pricing-card ul { list-style: none; text-align: left; margin: 30px 0; }
+        .pricing-card li { padding: 10px 0; border-bottom: 1px solid #eee; }
+        .pricing-card li:before { content: "✓"; color: #0066ff; margin-right: 10px; }
+        .social-proof { background: #0a0a0a; color: white; text-align: center; }
+        .social-proof h2 { font-size: 2.5rem; margin-bottom: 40px; }
+        .stats { display: flex; justify-content: center; gap: 80px; flex-wrap: wrap; }
+        .stat h3 { font-size: 4rem; color: #0066ff; }
+        .stat p { color: #888; }
+        footer { background: #0a0a0a; color: white; text-align: center; padding: 40px 0; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>OpsAI</h1>
+            <p class="tagline">AI Operations for Shopify Stores.<br>Replace 3 hires with one AI agency.</p>
+            <a href="#pricing" class="cta-button">See Pricing</a>
+        </div>
+    </header>
+
+    <section class="problems">
+        <div class="container">
+            <h2>Why Shopify Stores Choose Us</h2>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <h3>24/7 AI Customer Support</h3>
+                    <p>Handle 80%+ of inquiries automatically. Never lose a sale to slow response times.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>Cart Abandonment Recovery</h3>
+                    <p>AI-powered email flows that recover 15-25% of abandoned carts on autopilot.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>Inventory Forecasting</h3>
+                    <p>Predict stockouts before they happen. AI analyzes trends and seasons.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>AI Ad Management</h3>
+                    <p>Meta + Google Ads optimized by AI. Lower CPA, higher ROAS.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>Dynamic Pricing</h3>
+                    <p>AI adjusts prices based on demand, competition, and inventory.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>Content Generation</h3>
+                    <p>Product descriptions, emails, social posts — all AI-generated and brand-consistent.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="pricing">
+        <div class="container">
+            <h2>Simple, Transparent Pricing</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Foundation</h3>
+                    <div class="price">$1,500<span>/month</span></div>
+                    <p>For stores doing $10K-$50K/month</p>
+                    <ul>
+                        <li>AI Customer Support (24/7)</li>
+                        <li>Email Automation Setup</li>
+                        <li>Inventory Forecasting</li>
+                        <li>Weekly AI Reports</li>
+                        <li>Review Management</li>
+                    </ul>
+                    <a href="#contact" class="cta-button">Get Started</a>
+                </div>
+                <div class="pricing-card featured">
+                    <h3>Growth</h3>
+                    <div class="price">$3,500<span>/month</span></div>
+                    <p>For stores doing $50K-$200K/month</p>
+                    <ul>
+                        <li>Everything in Foundation</li>
+                        <li>AI Ad Management (Meta + Google)</li>
+                        <li>Dynamic Pricing</li>
+                        <li>AI Content Generation</li>
+                        <li>Predictive Analytics</li>
+                        <li>Priority Support</li>
+                    </ul>
+                    <a href="#contact" class="cta-button">Get Started</a>
+                </div>
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">$7,500<span>/month</span></div>
+                    <p>For stores doing $200K+/month</p>
+                    <ul>
+                        <li>Everything in Growth</li>
+                        <li>Custom AI Agent Development</li>
+                        <li>Full-Funnel Attribution AI</li>
+                        <li>AI Video/UGC Creation</li>
+                        <li>Executive Dashboard</li>
+                        <li>Dedicated AI Ops Manager</li>
+                    </ul>
+                    <a href="#contact" class="cta-button">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="social-proof">
+        <div class="container">
+            <h2>Trusted by Growing Brands</h2>
+            <div class="stats">
+                <div class="stat">
+                    <h3>$2.4M</h3>
+                    <p>Revenue Generated for Clients</p>
+                </div>
+                <div class="stat">
+                    <h3>80%</h3>
+                    <p>Support Tickets Automated</p>
+                </div>
+                <div class="stat">
+                    <h3>24/7</h3>
+                    <p>AI Operations Running</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <h2>Ready to Automate?</h2>
+            <p style="margin: 20px 0; color: #888;">Book a 15-minute call to see if we're a fit.</p>
+            <a href="https://calendly.com/" class="cta-button" style="margin-top: 20px;">Book a Call</a>
+            <p style="margin-top: 40px; color: #666;">hello@opsai.co</p>
+        </div>
+    </footer>
+</body>
+</html>
